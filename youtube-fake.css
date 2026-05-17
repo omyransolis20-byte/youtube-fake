@@ -1,0 +1,44 @@
+.karramo{
+    width:369px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.riche{
+    font-family: roboto,arial,sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    width: 300px;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 1px;
+    margin-left: 8px;
+    margin-bottom: 0px;
+    
+}
+.info{
+    font-family: arial,sans-serif;
+    font-size: 16px;
+    color: gray;
+    vertical-align: top;
+    margin-top: 0;
+    margin-left: 45px;
+}
+.author{
+    margin-bottom: 0;
+    margin-top: 3px;
+   
+}
+.video-info{
+    margin-top: 0;
+}
+.k{
+    width: 38px;
+    border-radius: 40px;
+    display: inline-block;
+    margin-bottom: 0px;
+    
+    
+}
+.dimension{
+    width:400px;
+}
